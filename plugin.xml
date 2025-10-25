@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>com.example.lab_isrpo_plugin</id>
+    <name>Мой Лабораторный Плагин</name>
+    <version>1.0</version>
+    <vendor>ТВОЁ ФИО</vendor>
+
+    <description>Плагин для лабораторной работы</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <actions>
+        <action id="MyLabAction"
+                class="MyAction"
+                text="Показать лабораторную"
+                description="Показывает информацию о лабораторной работе">
+            <add-to-group group-id="ToolsMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
